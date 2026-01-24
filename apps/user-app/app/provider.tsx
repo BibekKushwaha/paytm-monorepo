@@ -2,6 +2,7 @@
 
 import { SessionProvider } from "next-auth/react";
 
+console.log(sessionStorage);
 
 
 
