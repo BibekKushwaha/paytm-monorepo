@@ -3,7 +3,10 @@ import "./globals.css";
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import { Providers } from "./provider";
-import { AppbarClient } from "./appbarclient";
+import dynamic from "next/dynamic";
+
+const AppbarClient = dynamic(() => import("./appbarclient").then(mod => ({ default: mod.AppbarClient })), { ssr: false });
+
 const geist = Geist({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
