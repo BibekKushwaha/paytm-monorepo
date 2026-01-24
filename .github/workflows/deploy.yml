@@ -24,7 +24,7 @@ jobs:
         context: .
         file: ./docker/Dockerfile.user
         push: true
-        tags: mbibek116/paytm-user-app:latest
+        tags: mbibek116/paytm:latest
 
     - name: Verify Pushed Image
-      run: docker pull mbibek116/paytm-user-app:latest
+      run: docker pull mbibek116/paytm:latest
