@@ -1,6 +1,9 @@
-name: Build Succeeds on PR
+name: Build Succeeds
 
 on:
+  push:
+    branches:
+      - main
   pull_request:
     branches:
       - master
