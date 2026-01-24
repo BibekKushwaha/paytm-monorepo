@@ -3,9 +3,7 @@ import "./globals.css";
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
 import { Providers } from "./provider";
-import dynamic from "next/dynamic";
-
-const AppbarClient = dynamic(() => import("./appbarclient").then(mod => ({ default: mod.AppbarClient })), { ssr: false });
+import { AppbarWrapper } from "./AppbarWrapper";
 
 const geist = Geist({ subsets: ["latin"] });
 
@@ -23,7 +21,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={geist.className}>
         <Providers>
-          <AppbarClient />
+          <AppbarWrapper />
           {children}
         </Providers>
       </body>
