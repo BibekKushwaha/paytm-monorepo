@@ -13,7 +13,8 @@
     "prettier-plugin-tailwindcss": "^0.7.1",
     "prisma": "^7.2.0",
     "tsx": "^4.21.0",
-    "turbo": "^2.7.5"
+    "turbo": "^2.7.5",
+    "start-user-app": "cd ./apps/user-app && npm run start"
   },
   "engines": {
     "node": ">=18"
