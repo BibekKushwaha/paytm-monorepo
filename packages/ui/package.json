@@ -9,6 +9,7 @@
   ],
   "exports": {
     "./styles.css": "./dist/index.css",
+    "./appbar": "./dist/appbar.js",
     "./*": "./dist/*.js"
   },
   "license": "MIT",
