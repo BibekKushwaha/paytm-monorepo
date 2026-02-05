@@ -8,7 +8,8 @@ export default function Page() {
   const router = useRouter();
 
   useEffect(() => {
-    if (status === "loading") return; // Wait for session to load
+    
+    if (status === "loading") return;
 
     if (session?.user) {
       router.push('/dashboard');
